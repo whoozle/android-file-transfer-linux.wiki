@@ -1,4 +1,6 @@
-# android-file-transfer-linux wiki
+# android-file-transfer wiki
+Android File Transfer for Linux and Mac OSX — reliable MTP client with minimalistic UI 
+
 
 ## How to compile on OSX, short version 
 
