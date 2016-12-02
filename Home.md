@@ -2,7 +2,7 @@
 Android File Transfer for Linux and Mac OSX — reliable MTP client with minimalistic UI 
 
 
-## How to compile on OSX, short version 
+## How to prepare to compile on OSX, short version 
 
 Install MacPorts 
 https://guide.macports.org/chunked/installing.macports.html
@@ -11,3 +11,4 @@ https://guide.macports.org/chunked/installing.macports.html
 
    sudo port install qt5
 
+   Follow README.md 
