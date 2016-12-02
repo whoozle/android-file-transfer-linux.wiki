@@ -1,4 +1,4 @@
-# Welcome to the android-file-transfer-linux wiki!
+# android-file-transfer-linux wiki
 
 ## How to compile on OSX, short version 
 
